@@ -367,4 +367,4 @@ MIT
 
 If this project helps you, consider buying me a coffee ☕
 
-- PayPal ypi-2-22@mail.ru
+- PayPal kalugin.vitaliy23@gmail.com
